@@ -150,4 +150,5 @@ This is a normal paragraph:
     admin.site.register(Order, OrderAdmin)
 
 end code block
-![](C:\Users\david\Pictures\Screenshots)
+
+![ex_screenshout](C:\Users\david\Pictures\Screenshots)
